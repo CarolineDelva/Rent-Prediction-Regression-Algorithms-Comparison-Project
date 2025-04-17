@@ -1,0 +1,32 @@
+data/
+techinical/EDA/main_files
+
+data/processed-data/food_sampled_raw.csv
+data/processed-data/food_subset_raw.csv
+
+technical-details/EDA/main.ipynb
+technical-details/data-preprocessing/main.ipynb
+
+# 忽略所有数据文件
+data/
+*.csv
+*.xlsx
+*.json
+*.tsv
+
+# 忽略 Jupyter checkpoint
+.ipynb_checkpoints/
+
+# 忽略大模型或缓存
+*.h5
+*.pkl
+*.joblib
+
+# 忽略输出文件
+*_output/
+__pycache__/
+
+
+*.DS_Store
+/.quarto/
+_site/
