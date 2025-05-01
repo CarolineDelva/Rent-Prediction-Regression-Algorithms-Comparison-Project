@@ -1,6 +1,7 @@
 # A Comparative Study of Regression Algorithms for Apartment Rent Prediction Using Amenities, Layout, and Neighborhood Data
 
-## DSAN 5300 - Caroline Delva, Anile Choice, Group 21
+## DSAN 5300 - Caroline Delva, Anile Choice
+## Group 21
 
 ### Goal
 
